@@ -12,7 +12,7 @@ import io
 import re
 import json
 import difflib
-import uuid
+import uui
 import requests
 from dotenv import load_dotenv
 
