@@ -17,7 +17,7 @@ import requests
 from dotenv import load_dotenv
 
 try:
-    from PIL import Image
+    from PIL import Imag
     PIL_AVAILABLE = True
 except ImportError:
     PIL_AVAILABLE = False
